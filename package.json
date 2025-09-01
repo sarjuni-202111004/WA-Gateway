@@ -1,0 +1,13 @@
+{
+  "name": "wa-gateway",
+  "version": "1.0.0",
+  "main": "server.js",
+  "type": "module",
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.18",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "link-preview-js": "^3.1.0",
+    "qrcode": "^1.5.4"
+  }
+}
